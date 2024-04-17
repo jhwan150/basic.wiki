@@ -88,10 +88,30 @@ git push -u origin main
 
 ![image](https://github.com/jhwan150/basic/assets/163283956/1af175dd-e418-4665-8a5d-ceb9f0400ae4)
 
----------------------------------
+세팅-페이지--루트
+
 완성
 
 ![image](https://github.com/jhwan150/basic/assets/163283956/3cc30964-2a80-47a0-9a17-91b429e7ab13)
 ![image](https://github.com/jhwan150/basic/assets/163283956/27978911-c963-4243-addb-f44fcdfc7166)
+
+---------------------------------------------------------------------------------
+👍 github에 계속 업데이트 하는 방법
+
+1.추가할 파일 더하기
+```
+git add . 
+```
+
+2.history 만들기
+```
+git commit -m "417 업그레이드"
+```
+
+3.github에 올리기
+```
+git push -u origin main
+```
+
 
 
