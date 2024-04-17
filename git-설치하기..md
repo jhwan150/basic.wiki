@@ -66,7 +66,11 @@ git commit -m "first commit"
 ```
 /" " 안에는 수정 및 등록에 관환 메모를 적음, 한글도 가능함  * -m은 메세지의 준말임.
 
-4. github repository와 내 로컬 프로젝트랑 연결
+4.github repository와 내 로컬 프로젝트랑 연결
 ```
 git remote add origin https://github.com/jhwan150/flex-site.git
+```
+5.마지막 연결
+```
+git push -u origin main
 ```
