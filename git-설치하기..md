@@ -11,6 +11,9 @@ Standalone Installer에 있는 64-bit Git for Windows Setup. 설치.
 클릭해서 Bash를 열고 나서 유저 이름 설정
 
 -임의로 이름을 넣으면 된다.
+```
+git config --global user.name "jungwhan"
+```
 
 그 후 유저 이메일을 설정하기
 
