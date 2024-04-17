@@ -59,3 +59,14 @@ git init을 비쥬얼스튜디오의 새터미널에 입력
 git add .
 ```
 *.(점)은 모든 파일이라는 의미이다, 선택적으로 올리고 싶으면 add 뒤에 파일 이름을 붙여줌( ex)git add index.html)
+
+3.history 만들기
+```
+git commit -m "first commit" 
+/" " 안에는 수정 및 등록에 관환 메모를 적음, 한글도 가능함  * -m은 메세지의 준말임.
+```
+
+4. github repository와 내 로컬 프로젝트랑 연결
+```
+git remote add origin https://github.com/jhwan150/flex-site.git
+```
