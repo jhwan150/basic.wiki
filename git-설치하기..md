@@ -18,7 +18,9 @@ git config --global user.name "jungwhan"
 
 ![image](https://github.com/jhwan150/basic/assets/163283956/e3ecc82c-8a3e-42f8-8bb8-fff082ad84e0)
 
-
 그 후 유저 이메일을 설정하기
 
 -★ 반드시 gibhub가입시 사용한 이메일을 써주어야 한다.
+```
+git config --global user.email "dkrak3617@gmail.com"
+```
