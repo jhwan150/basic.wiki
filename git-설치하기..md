@@ -24,3 +24,7 @@ git config --global user.name "jungwhan"
 ```
 git config --global user.email "dkrak3617@gmail.com"
 ```
+복사해서 우클릭 후 paste를 클릭(붙여넣기)한다. 
+
+![image](https://github.com/jhwan150/basic/assets/163283956/4ecc3d17-3b2c-467a-b3e7-fd9dc7171e2a)
+
