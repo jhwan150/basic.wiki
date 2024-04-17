@@ -4,9 +4,10 @@
 
 Standalone Installer에 있는 64-bit Git for Windows Setup. 설치.
 
+설치후 폴더 안에서 우클릭 후 open Git Bash here 클릭.
+
 ![image](https://github.com/jhwan150/basic/assets/163283956/685b3033-f238-4f3f-bcee-dcdcbd4df2f7)
 
-설치후 폴더 안에서 우클릭 후 open Git Bash here 클릭.
 
 클릭해서 Bash를 열고 나서 유저 이름 설정
 
@@ -27,4 +28,11 @@ git config --global user.email "dkrak3617@gmail.com"
 복사해서 우클릭 후 paste를 클릭(붙여넣기)한다. 
 
 ![image](https://github.com/jhwan150/basic/assets/163283956/4ecc3d17-3b2c-467a-b3e7-fd9dc7171e2a)
+
+-------
+정보 확인하기
+
+```
+git config --list
+```
 
