@@ -67,11 +67,13 @@ git commit -m "first commit"
 
 /" " 안에는 수정 및 등록에 관환 메모를 적음, 한글도 가능함  * -m은 메세지의 준말임.
 
-master 자리에 branch
 
 ```
 git branch -M main
 ```
+
+master 자리에 branch 이름이 main이 된다는 뜻
+
 
 4.github repository와 내 로컬 프로젝트랑 연결
 ```
