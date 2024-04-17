@@ -64,16 +64,28 @@ git add .
 ```
 git commit -m "first commit" 
 ```
+
 /" " 안에는 수정 및 등록에 관환 메모를 적음, 한글도 가능함  * -m은 메세지의 준말임.
+
+master 자리에 branch
+
+```
+git branch -M main
+```
 
 4.github repository와 내 로컬 프로젝트랑 연결
 ```
 git remote add origin https://github.com/jhwan150/flex-site.git
 ```
-5.마지막 연결
+5.github에 올리기
 ```
 git push -u origin main
 ```
+
+
+
+![image](https://github.com/jhwan150/basic/assets/163283956/1af175dd-e418-4665-8a5d-ceb9f0400ae4)
+
 ---------------------------------
 완성
 
