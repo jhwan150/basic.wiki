@@ -35,4 +35,8 @@ git config --global user.email "dkrak3617@gmail.com"
 ```
 git config --list
 ```
+복사해서 이메일 밑에 넣어준다.
+
+![image](https://github.com/jhwan150/basic/assets/163283956/7a2d7dee-2530-4aa7-9647-281b67272a4a)
+
 
